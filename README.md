@@ -8,7 +8,7 @@
 - SOC Engineer
 
 🛠️ Technologies:
-Python • Linux • Wazuh • MySQL
+Python • C++ • Linux • Wazuh • MySQL
 
 📚 Currently learning:
 - Incident Response
