@@ -18,3 +18,4 @@ Python • C++ • Linux • Wazuh • MySQL
 
 📫 Reach me:
 LinkedIn: https://www.linkedin.com/in/diftya-azzahra-685a23248/
+Email: diftyaazzahra85@gmail.com
