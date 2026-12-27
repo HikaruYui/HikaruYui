@@ -5,7 +5,7 @@
 🔵 Currently focused on:
 - Digital Forensics & Incident Response (DFIR)
 - Blue Team Operations
-- SOC Engineer
+- SOC Engineer.
 📚 Currently learning:
 - Incident Response
 - Detection Engineering
